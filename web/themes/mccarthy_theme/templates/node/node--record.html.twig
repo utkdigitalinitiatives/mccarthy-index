@@ -152,9 +152,10 @@
         </div>
 
         {% if not node.field_collection.isEmpty() %}
-          <div class="record-detail__provenance link-link">
-            <h2 class="record-detail__section-title">Collection</h2>
-            <p class="text-smokey">{{ content.field_collection }}</p>
+          <div class="record-detail__group link-link">
+            <h2 class="record-detail__group-title text-smokey">On-Site Designation</h2>
+              <dd class="record-field__value text-smokey">{{ content.field_collection }}</dd>
+            </dl>
           </div>
         {% endif %}
       </div>
@@ -162,8 +163,8 @@
   </header>
 
   {% if not node.field_publication_description.isEmpty() %}
-    <section class="record-detail__section">
-      <h2 class="record-detail__section-title">Description</h2>
+    <section class="record-field">
+      <p class="record-field__label">Description</p>
       <div class="record-detail__description text-smokey">
         {{ content.field_publication_description }}
       </div>
