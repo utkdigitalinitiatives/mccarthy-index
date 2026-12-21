@@ -104,10 +104,10 @@
         <div class="record-detail__divider"></div>
 
         <div class="record-detail__row-inline record-detail__row-inline--four">
-          {% if not node.field_collection.isEmpty() %}
+          {% if not node.field_provenance.isEmpty() %}
             <dl class="record-field">
-              <dt class="record-field__label text-smokey">Collection</dt>
-              <dd class="record-field__value text-smokey">{{ content.field_collection }}</dd>
+              <dt class="record-field__label text-smokey">Provenance</dt>
+              <dd class="record-field__value link-link">{{ content.field_provenance.0 }}</dd>
             </dl>
           {% endif %}
           {% if not node.field_length.isEmpty() %}
@@ -151,10 +151,11 @@
           </dl>
         </div>
 
-        {% if not node.field_provenance.isEmpty() %}
-          <div class="record-detail__provenance link-link">
-            <h2 class="record-detail__section-title">Provenance</h2>
-            <p>{{ content.field_provenance.0 }}</p>
+        {% if not node.field_collection.isEmpty() %}
+          <div class="record-detail__group link-link">
+            <h2 class="record-detail__group-title text-smokey">On-Site Designation</h2>
+              <dd class="record-field__value text-smokey">{{ content.field_collection }}</dd>
+            </dl>
           </div>
         {% endif %}
       </div>
@@ -162,8 +163,8 @@
   </header>
 
   {% if not node.field_publication_description.isEmpty() %}
-    <section class="record-detail__section">
-      <h2 class="record-detail__section-title">Description</h2>
+    <section class="record-field">
+      <p class="record-field__label">Description</p>
       <div class="record-detail__description text-smokey">
         {{ content.field_publication_description }}
       </div>
