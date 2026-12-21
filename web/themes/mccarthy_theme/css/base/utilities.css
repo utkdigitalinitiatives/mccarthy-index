@@ -456,6 +456,34 @@ a:active {
   text-decoration: underline;
 }
 
+@media (max-width: 600px) {
+  .search-view__page-size {
+    box-sizing: border-box;
+    flex-wrap: nowrap;
+    align-items: flex-end;
+    width: fit-content;
+    margin-left: 0;
+    border-radius: 1rem;
+  }
+
+  .search-view__page-size .form-item {
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+  }
+
+  .search-view__page-size select {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .search-view__page-size button {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0 0.25rem;
+  }
+}
+
 /* Base figure reset & shrink-wrap fix */
 :is(.node__content, .field--type-text-with-summary, .field--type-text-long) figure {
   display: table;
