@@ -145,13 +145,17 @@
 
 .sidebar-nav__citation {
     margin: 1rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid #e5e2da;
     font-size: 0.85rem;
+    line-height: 1.5;
     overflow-wrap: anywhere;
 }
 
 .sidebar-nav__citation h3 {
     margin: 0 0 0.5rem;
-    font-size: 1em;
+    font-size: 0.95em;
+    font-weight: 700;
 }
 
 .sidebar-nav__citation p {
@@ -173,6 +177,14 @@
     padding: 0 0.75rem;
     background: var(--utk-logo--white);
     cursor: pointer;
+}
+
+.sidebar-nav__citation + .sidebar-nav__toggle {
+    margin-top: 1.5rem;
+}
+
+.sidebar-nav--collapsed .sidebar-nav__citation + .sidebar-nav__toggle {
+    margin-top: 1rem;
 }
 
 .sidebar-nav--collapsed .sidebar-nav__toggle {
