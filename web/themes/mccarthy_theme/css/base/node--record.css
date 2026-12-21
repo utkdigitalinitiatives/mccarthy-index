@@ -180,10 +180,6 @@
     background-color: rgb(from var(--utk-logo--smokey) r g b / 0.12);
 }
 
-.record-detail__provenance {
-    margin-top: 1.75rem;
-}
-
 .record-detail__section-title {
     font-size: 0.9rem;
     font-weight: 700;
@@ -196,12 +192,6 @@
 .record-detail__section .record-detail__section-title {
     font-size: 1.5rem;
     letter-spacing: 0.02em;
-}
-
-.record-detail__provenance p {
-    font-style: italic;
-    color: var(--utk-logo--smokey);
-    margin: 0;
 }
 
 .record-detail__section {
@@ -236,7 +226,6 @@
 .record-annotation__quote {
     flex: 1 1 320px;
     min-width: 0;
-    font-style: italic;
     line-height: 1.7;
     margin: 0;
     padding-left: 1.25rem;
