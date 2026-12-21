@@ -24,6 +24,7 @@
 .sidebar-nav--collapsed .sidebar-nav__title,
 .sidebar-nav--collapsed .sidebar-nav__label,
 .sidebar-nav--collapsed .sidebar-nav__brand-label,
+.sidebar-nav--collapsed .sidebar-nav__citation,
 .sidebar-nav--collapsed .sidebar-nav__toggle-label {
     display: none;
 }
@@ -140,6 +141,21 @@
 
 .sidebar-nav__item--active .sidebar-nav__icon {
     opacity: 1;
+}
+
+.sidebar-nav__citation {
+    margin: 1rem 0 0;
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+}
+
+.sidebar-nav__citation h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1em;
+}
+
+.sidebar-nav__citation p {
+    margin: 0 0 0.5rem;
 }
 
 .sidebar-nav__toggle {
