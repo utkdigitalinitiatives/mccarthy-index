@@ -57,6 +57,7 @@ base:
     js/sidebar-nav.js: {}
     js/back-to-top.js: {}
     js/disable-ajax-scroll.js: {}
+    js/search-view-toolbar.js: {}
   dependencies:
     - core/drupal
     - core/once
